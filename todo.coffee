@@ -1,0 +1,6 @@
+- REFACTORISATION
+    - pages 
+        -> ao am app/views ???
+            - index.php
+            - produit.php
+    - sary alefa ao am public/assets/img
